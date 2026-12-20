@@ -1,0 +1,28 @@
+
+{
+  "type": "list",
+  "headline": "MY IPTV PORTAL",
+  "items": [
+    {
+      "title": "IBO PLAYER",
+      "action": "link",
+      "data": {
+        "link": "https://ibob.app"
+      }
+    },
+    {
+      "title": "IPTV SMARTERS",
+      "action": "link",
+      "data": {
+        "link": "https://www.iptvsmarters.com/"
+      }
+    },
+    {
+      "title": "HOT PLAYER",
+      "action": "link",
+      "data": {
+        "link": "https://www.google.com/"
+      }
+    }
+  ]
+}
