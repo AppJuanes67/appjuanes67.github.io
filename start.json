@@ -1,0 +1,6 @@
+{
+  "name": "Mon Portail IPTV",
+  "version": "1.0.0",
+  "parameter": "menu:https://appjuanes67.github.io/mon-portail-iptv/menu.json",
+  "welcome": "none"
+}
