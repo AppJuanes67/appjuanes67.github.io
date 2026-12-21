@@ -1,27 +1,33 @@
 
+
 {
-  "type": "list",
   "headline": "MY IPTV PORTAL",
-  "items": [
+  "menu": [
     {
-      "title": "IBO PLAYER",
-      "action": "link",
+      "label": "MES APPLICATIONS IPTV",
+      "icon": "tv",
       "data": {
-        "link": "https://ibob.app"
-      }
-    },
-    {
-      "title": "IPTV SMARTERS",
-      "action": "link",
-      "data": {
-        "link": "https://www.iptvsmarters.com/"
-      }
-    },
-    {
-      "title": "HOT PLAYER",
-      "action": "link",
-      "data": {
-        "link": "https://www.google.com/"
+        "type": "pages",
+        "template": {
+          "type": "default",
+          "layout": "0,0,4,3",
+          "color": "msx-glass",
+          "icon": "tv"
+        },
+        "items": [
+          {
+            "title": "IBO PLAYER",
+            "action": "link:window:https://ibob.app"
+          },
+          {
+            "title": "IPTV SMARTERS",
+            "action": "link:window:https://www.iptvsmarters.com/"
+          },
+          {
+            "title": "HOT PLAYER",
+            "action": "info:Adresse du lecteur à configurer"
+          }
+        ]
       }
     }
   ]
