@@ -24,9 +24,9 @@
             "action": "link:window:https://www.iptvsmarters.com/"
           },
           {
-            "title": "HOT PLAYER",
-            "action": "info:Hot Player - adresse a configurer"
-          }
+  "title": "HOT PLAYER",
+  "action": "link:window:https://www.google.com/"
+}
         ]
       }
     }
