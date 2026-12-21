@@ -1,34 +1,10 @@
 
+
 {
-  "headline": "MY IPTV PORTAL",
-  "menu": [
-    {
-      "label": "MES APPLICATIONS IPTV",
-      "icon": "tv",
-      "data": {
-        "type": "pages",
-        "template": {
-          "type": "default",
-          "layout": "0,0,4,3",
-          "color": "msx-glass",
-          "icon": "tv"
-        },
-        "items": [
-          {
-            "title": "IBO PLAYER",
-            "action": "link:window:https://ibob.app"
-          },
-          {
-            "title": "IPTV SMARTERS",
-            "action": "link:window:https://www.iptvsmarters.com/"
-          },
-          {
-            "title": "HOT PLAYER",
-            "action": "info:Adresse du lecteur à configurer"
-          }
-        ]
-      }
-    }
-  ]
+  "name": "Mon Portail IPTV",
+  "version": "1.0.0",
+  "parameter": "menu:https://appjuanes67.github.io/menu.json",
+  "welcome": "none"
 }
+
 
